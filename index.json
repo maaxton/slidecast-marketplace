@@ -1,0 +1,910 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": null,
+  "items": [
+    {
+      "id": "apex-athletics",
+      "name": "apex-athletics",
+      "displayName": "APEX Athletics",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "de4e96f1-d218-4e9b-999a-55aa9edaffa5",
+          "name": "APEX Athletics"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "91be2ed1-3b1a-4d61-9ab4-5b69ae57826d",
+          "filename": "Gym Fitness.mp4",
+          "size": 1545316,
+          "checksum": "sha256:a4ca14cbb260005fd6c761544219096c2e90fb148380afc5bae801421ef7f3a6"
+        },
+        {
+          "uuid": "fbee7d17-9edc-465d-a501-829aa7984250",
+          "filename": "gym-1.jpg",
+          "size": 328893,
+          "checksum": "sha256:37def688fe5d172a866e4dc9f2ea681f91988f39ba91b21974c49fe93536feef"
+        },
+        {
+          "uuid": "6a9a510e-91e0-4b1c-8667-a1252388f9c6",
+          "filename": "gym-2.jpg",
+          "size": 351786,
+          "checksum": "sha256:cdb31ca6ff944fc732ffbc85ef15004890780c3c740e74daee4f03c2002b1352"
+        },
+        {
+          "uuid": "0db3b7c8-5a2f-4bae-84ff-25d73ae5175a",
+          "filename": "gym-3.jpg",
+          "size": 554946,
+          "checksum": "sha256:7828aa22d4b4d29c1718ae80d6b09534439da376a38dcf3f369cccbf6fc641f1"
+        },
+        {
+          "uuid": "565bea98-b185-4e50-a8a3-b9a260a4400d",
+          "filename": "gym-5.jpg",
+          "size": 315772,
+          "checksum": "sha256:7c680e5770ec505e67765647e79c2fd7797c75fcf8ba4cd2e0bff923fa722c1e"
+        },
+        {
+          "uuid": "72930bad-e9ce-4b3c-a6c4-5caeadc9ba85",
+          "filename": "gym-6.jpg",
+          "size": 221104,
+          "checksum": "sha256:163df83d97ce1913dd47f1bea3f81ab5841d72bc6d4d222819c75b718df7bb7d"
+        },
+        {
+          "uuid": "bd1b2995-37d7-49eb-8e4f-db01f2794fdc",
+          "filename": "gym-7.jpg",
+          "size": 208137,
+          "checksum": "sha256:c8a97d1fb9ecd0f17547de0f852eea6380f51108983229adcf86534c52f6ceca"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/apex-athletics-1.0.0.zip",
+          "size": 3518015,
+          "sha256": "45ef309f053a5d648488bb6a1bf5ea7130a6401208c64099029037a9d885e582"
+        }
+      ]
+    },
+    {
+      "id": "brew-bloom-cafe",
+      "name": "brew-bloom-cafe",
+      "displayName": "Brew & Bloom Cafe",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "9ce3bcc8-67a1-4586-b32e-d73f59bb0ba4",
+          "name": "Brew & Bloom Cafe"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "2008922a-3966-47f6-b350-abab5afd8183",
+          "filename": "Coffee Shop.mp4",
+          "size": 1280172,
+          "checksum": "sha256:1237827cb4f090bcdcf55894b7017451ae2e8ae384308c09c824e8348da21919"
+        },
+        {
+          "uuid": "70a025a0-b53f-401d-93e9-03ed6a736a70",
+          "filename": "coffee-1.jpg",
+          "size": 260667,
+          "checksum": "sha256:242d618db5059aceafcdb389fb652d5e8a1bb07288a24cef650a073d1c1eb8b6"
+        },
+        {
+          "uuid": "b33202b0-2920-42a5-b45b-50ae254781b4",
+          "filename": "coffee-2.jpg",
+          "size": 308258,
+          "checksum": "sha256:c7034b7c2bda2a90c84457f8071003c0a30464cd3aa202dd634ff1743d3638a0"
+        },
+        {
+          "uuid": "066b5bbe-709b-4571-bfed-2cc7810d2a1c",
+          "filename": "coffee-3.jpg",
+          "size": 275243,
+          "checksum": "sha256:2f122f3b878dbbf14065fc1ac461eb2eab119eff3424d4cc2df119380eed7406"
+        },
+        {
+          "uuid": "a01fe37f-1908-4c96-ac15-fbe52138bd97",
+          "filename": "coffee-4.jpg",
+          "size": 165646,
+          "checksum": "sha256:2109be566e89e1ded9bf808ac0a718392292049d14b4f301882d0c26629e9e14"
+        },
+        {
+          "uuid": "8eee327f-d59a-41b9-b89b-33608e77f05c",
+          "filename": "coffee-5.jpg",
+          "size": 376245,
+          "checksum": "sha256:9ebd5620ebc6403b76bfa161a1d7aede33722dd9a3244e1472feb8ba50637a6d"
+        },
+        {
+          "uuid": "c3d625ff-dff0-4f7e-9f74-63c52ea78247",
+          "filename": "coffee-6.jpg",
+          "size": 352511,
+          "checksum": "sha256:fdaf1b47427b92b3afed1279eff194d47e3df5fd5ef9f8eccdee517bf453b856"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/brew-bloom-cafe-1.0.0.zip",
+          "size": 3014871,
+          "sha256": "534db5719419579030ebd2cce33603df2ef6921cbb4e66a31fa014baf402fb60"
+        }
+      ]
+    },
+    {
+      "id": "elite-motors",
+      "name": "elite-motors",
+      "displayName": "Elite Motors",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "1d97a6b6-9537-4d3d-a5f5-16c27c50b4cf",
+          "name": "Elite Motors"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "5e7f3256-9d16-4cfa-8696-75fa5965de42",
+          "filename": "Luxury Car.mp4",
+          "size": 1297711,
+          "checksum": "sha256:312108a990bf78480eb344993f652f7ac828a3c6ce34f3dc86b5ca4a2be6a36a"
+        },
+        {
+          "uuid": "da02f57a-8124-469a-847e-12816362fd68",
+          "filename": "cars-1.jpg",
+          "size": 303446,
+          "checksum": "sha256:0fe03ed984a1703ee2f116729ce2caecebdc99675aaa0da669020243d791b44a"
+        },
+        {
+          "uuid": "44b97fc0-f269-4f23-aa5e-2a669cf07b06",
+          "filename": "cars-2.jpg",
+          "size": 239531,
+          "checksum": "sha256:a89971d4c390c6ac791d84bca394b734af4b0bb545d6c21ed2013f5d9841c9f6"
+        },
+        {
+          "uuid": "30559afa-d020-46db-b260-76862d4260eb",
+          "filename": "cars-3.jpg",
+          "size": 357331,
+          "checksum": "sha256:dab7c10f6d5cc3e4f5d8ed01ac69b66218168c07b79d7f9aa6ef15b43d6eedcc"
+        },
+        {
+          "uuid": "f694bf01-16b8-4256-bfe0-e3b24a77e5d0",
+          "filename": "cars-4.jpg",
+          "size": 230972,
+          "checksum": "sha256:0474e327bc9d3caaf71f0c97709aa24c76be9d7e0962b6fe49410891b62aff00"
+        },
+        {
+          "uuid": "766965bb-c824-4245-8ac5-408ca038dc46",
+          "filename": "cars-5.jpg",
+          "size": 254756,
+          "checksum": "sha256:80f4f41736e1a06f9af03786e9443fdbbf43f0dd147861d4100f3a1848074cf1"
+        },
+        {
+          "uuid": "ec9bf694-8717-409b-93e6-7977240af23b",
+          "filename": "cars-6.jpg",
+          "size": 324948,
+          "checksum": "sha256:3db383cc3a81a79ab8885cb62ced8ac2984b9ed93d253e8b9e11944ff7ea14e2"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/elite-motors-1.0.0.zip",
+          "size": 3002201,
+          "sha256": "d09a0468d00b6a86ca632457d5511ea2e4feb95e64a496e712c675b862682746"
+        }
+      ]
+    },
+    {
+      "id": "grand-meridian-hotel",
+      "name": "grand-meridian-hotel",
+      "displayName": "Grand Meridian Hotel",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "d697944a-af56-40bf-89fc-92f5a1914a04",
+          "name": "Grand Meridian Hotel"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "d0a74688-7ff3-4860-95ea-5b7093718e02",
+          "filename": "Hotel Lobby.mp4",
+          "size": 811036,
+          "checksum": "sha256:ab252935bd8f4b4fe5b9e8fdac7175ac637eb5f22477949bbd6d2690ae5da382"
+        },
+        {
+          "uuid": "c1ad79a5-8edb-4069-a619-43e4560bac95",
+          "filename": "hotel-1.jpg",
+          "size": 518570,
+          "checksum": "sha256:c2925405c651e998ed79b1a77af8db70ac7ea604a9742210b7e97f69ee7ee9a2"
+        },
+        {
+          "uuid": "e82a0c47-03f6-4f10-80a5-8baf18f8a4df",
+          "filename": "hotel-2.jpg",
+          "size": 413588,
+          "checksum": "sha256:1731afc6ca5d86cbc2954c843bab5af53a993fe5ed1d37900c9215a3f6143111"
+        },
+        {
+          "uuid": "24a2fce9-0eef-4d2a-b7cb-785c36ab23e9",
+          "filename": "hotel-3.jpg",
+          "size": 397133,
+          "checksum": "sha256:e8012041ad61bca18be2413bc823fa9e19c5d5c96ca4e4b08e5ed3fbd9e7d795"
+        },
+        {
+          "uuid": "71dddf74-ab49-4f46-b733-87b76cd0bcc3",
+          "filename": "hotel-4.jpg",
+          "size": 655017,
+          "checksum": "sha256:40fc00f0183952111b0ebc77c65bde14d15832399f2249cc238c4620b253a948"
+        },
+        {
+          "uuid": "5b915f26-d3c0-4355-82b5-c3c62521694f",
+          "filename": "hotel-5.jpg",
+          "size": 589033,
+          "checksum": "sha256:3c8b340d5b04e005979fb5f559b08b905bcae3cc85d91cddb681733f73fc8084"
+        },
+        {
+          "uuid": "b4434e97-40b7-4d25-ab9a-e5cc08ad21c4",
+          "filename": "hotel-6.jpg",
+          "size": 379886,
+          "checksum": "sha256:eeaa522e3352c4990623e3514dcc58f253cb7da5c8291171c02711c80b5c2f95"
+        },
+        {
+          "uuid": "620c2df6-e37a-487d-bdcc-71a93b0d0d09",
+          "filename": "hotel-7.jpg",
+          "size": 387937,
+          "checksum": "sha256:53c57b2cca3316edc2ad6087149e204e1e1f83794e8bf978c38e3e83d69d9ef3"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/grand-meridian-hotel-1.0.0.zip",
+          "size": 4149257,
+          "sha256": "9f5aab9c2b0160e2e1ad2afeaad2606307223e62039c7bff8880ef2acee50c70"
+        }
+      ]
+    },
+    {
+      "id": "harmony-health-clinic",
+      "name": "harmony-health-clinic",
+      "displayName": "Harmony Health Clinic",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "34d2ccae-1728-4e5a-b7a3-bacd161af359",
+          "name": "Harmony Health Clinic"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "0031c184-e3bf-41c7-8e56-9d5f77da6ec3",
+          "filename": "Wellness Spa.mp4",
+          "size": 706852,
+          "checksum": "sha256:10604b8714fd1f2e91dcfc30bee80b038f14d4ec7241e44a46579f01a5d0d2c7"
+        },
+        {
+          "uuid": "63bb68b9-5cdb-4aa4-8357-881d93cd392a",
+          "filename": "medical-1.jpg",
+          "size": 288848,
+          "checksum": "sha256:1575c8f8a5148eca4316d020353a130d106a426c84c3d49739b501158b05cd81"
+        },
+        {
+          "uuid": "25350175-e628-4938-959f-6815fa332fd8",
+          "filename": "medical-2.jpg",
+          "size": 338388,
+          "checksum": "sha256:3cc6f559360c428743a07395b50df061562da0315d34ffe2094ee13b3be489bd"
+        },
+        {
+          "uuid": "1df35e90-43b1-459e-9ea2-0b835e4614b9",
+          "filename": "medical-3.jpg",
+          "size": 388852,
+          "checksum": "sha256:1f4cde6c0877892d9885f3d64304b6c17c3a0efabce1f05ce6d925197b8ff097"
+        },
+        {
+          "uuid": "d54cbf76-cde0-44c8-9aaf-a17b283e43cd",
+          "filename": "medical-4.jpg",
+          "size": 150584,
+          "checksum": "sha256:6a78d04a63347b9c8d228f6a49526dcb860a48fe759bae0796be22b8e06aaa60"
+        },
+        {
+          "uuid": "5c073251-be2d-420a-918d-b3d556321c5d",
+          "filename": "medical-6.jpg",
+          "size": 246993,
+          "checksum": "sha256:6f1854ab4941db74789f1e7b9bc64d18fb864767f023f94d63910606af632000"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/harmony-health-clinic-1.0.0.zip",
+          "size": 2116708,
+          "sha256": "a64fa173d4e12d486fceb283338a56cae826cad11b621487dbd0b0d7ba1f4336"
+        }
+      ]
+    },
+    {
+      "id": "luxe-co",
+      "name": "luxe-co",
+      "displayName": "Luxe & Co",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "16365a00-a771-4f6e-965c-61f8fac8968b",
+          "name": "Luxe & Co"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "71000c31-5101-42a0-b548-a95e41b7213c",
+          "filename": "Fashion Boutique.mp4",
+          "size": 3931079,
+          "checksum": "sha256:5f91e10ce5040421d01791dcb1fbde071163599475d1d8b2aee51d96d6182cae"
+        },
+        {
+          "uuid": "dee19036-0ce4-4fc3-a154-8eb0b2aabd44",
+          "filename": "fashion-1.jpg",
+          "size": 326838,
+          "checksum": "sha256:63ed096014d46ec84b6ff4546f29d23d4906ec03035d35670c655ca049b5b03d"
+        },
+        {
+          "uuid": "45bfe719-3b87-4977-a5b1-667670813501",
+          "filename": "fashion-2.jpg",
+          "size": 330023,
+          "checksum": "sha256:7d6f6d00f82b90e7e3db66b915fc69c362ca25fef41c103d186c17ae327dd26c"
+        },
+        {
+          "uuid": "b010eed2-71f7-418e-af70-ca5b0ccc6dfc",
+          "filename": "fashion-3.jpg",
+          "size": 238117,
+          "checksum": "sha256:8a859b2a5230e9b0d2132cf80c06770709fe87c750f01aaa76f412f791a75c65"
+        },
+        {
+          "uuid": "eb691c2f-ef22-48e7-a2de-6d22e3f933d8",
+          "filename": "fashion-4.jpg",
+          "size": 452574,
+          "checksum": "sha256:2fcf02c114a52c61987b2b273a25dd75b5370dff7ffca0ee930cc931794f94ae"
+        },
+        {
+          "uuid": "bf3298c4-937b-45bd-a282-3883ea162e71",
+          "filename": "fashion-5.jpg",
+          "size": 255937,
+          "checksum": "sha256:f2f3ba7ad2a1a9a62ea4a08f80773202fdc55cd18fdb456b1e989a75cfe57c14"
+        },
+        {
+          "uuid": "9d643d75-cd8e-49a9-89fd-0853154c3db0",
+          "filename": "fashion-6.jpg",
+          "size": 255388,
+          "checksum": "sha256:97f20c97f13d95012f2a7c73067f3e17f72a55ae35bf07aa689f078f7bc3d86d"
+        },
+        {
+          "uuid": "2851672d-1190-4814-8dec-350ed0895da7",
+          "filename": "fashion-7.jpg",
+          "size": 315959,
+          "checksum": "sha256:6a75114098e5f9843ac35d73ea4390816db95d89ba1f25d54ee5d7c8f56df066"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/luxe-co-1.0.0.zip",
+          "size": 6101119,
+          "sha256": "f611a7375a115d6ae656760254b6845fd556b02bd21b83a7d31441c6903bc4eb"
+        }
+      ]
+    },
+    {
+      "id": "sunset-villa-retreat",
+      "name": "sunset-villa-retreat",
+      "displayName": "Sunset Villa Retreat",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "0624f6d1-3749-4c90-b780-bbac462248d8",
+          "name": "Sunset Villa Retreat"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "e971bf1f-578f-4229-8b43-4bae59a552ef",
+          "filename": "Beach Sunset.mp4",
+          "size": 3901777,
+          "checksum": "sha256:1b220fc2b0c2d40f3f3b0c33cfb4aa3ed89c427d1d46e38dd8c7591e5cd25660"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/sunset-villa-retreat-1.0.0.zip",
+          "size": 3900611,
+          "sha256": "a36d35700dfd31b1a3583eceea8610f8da040201f33cff393168b0b49301406d"
+        }
+      ]
+    },
+    {
+      "id": "techflow-solutions",
+      "name": "techflow-solutions",
+      "displayName": "TechFlow Solutions",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "66d9286f-1cd1-4e7d-aed6-8368b0023c45",
+          "name": "TechFlow Solutions"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "f050236c-a605-4150-9604-f31ae51a55c4",
+          "filename": "Tech Office.mp4",
+          "size": 578096,
+          "checksum": "sha256:fd7925c2df9f4ad71e49bdde8662cec769797417c130a501193bedecd84fb2a4"
+        },
+        {
+          "uuid": "dcb2dfa0-ca39-4044-bf59-9f8512ae4ef4",
+          "filename": "tech-office-1.jpg",
+          "size": 330442,
+          "checksum": "sha256:6c68411cb64276148e627e89a224e0b5c75f6189420c6c51108730ae513c0e3e"
+        },
+        {
+          "uuid": "ae82293b-63bd-473b-a176-d36f1939c4c9",
+          "filename": "tech-office-2.jpg",
+          "size": 403964,
+          "checksum": "sha256:5838e8bc0d77499a50d90dbe75fe0f51c175ccb525a1f1231ecab6be7ea01f47"
+        },
+        {
+          "uuid": "142c2f85-1ce9-454e-8fc6-78f0a921bc6e",
+          "filename": "tech-3.jpg",
+          "size": 295064,
+          "checksum": "sha256:4d7224fbf59c27eb65875cfaaa696266ca363f8463ed7f347dc0c565dbd11cb0"
+        },
+        {
+          "uuid": "ac8fbda9-4edf-4dc3-9078-65ad02476e40",
+          "filename": "tech-4.jpg",
+          "size": 344862,
+          "checksum": "sha256:22f6cd92cefa0619a9647ef2203f478a89bbe08fdc6946fb7e40a0a0184fbe1a"
+        },
+        {
+          "uuid": "b34d00ae-aa49-48b7-b3c0-2408094ad18d",
+          "filename": "tech-5.jpg",
+          "size": 399800,
+          "checksum": "sha256:c7e1c710dd72a62861d3bdc1dc51ac380f8f8e1536807028fb720417a70de6f9"
+        },
+        {
+          "uuid": "3bdc433f-c66d-47f2-9ec5-9cfdd81d6e5b",
+          "filename": "tech-6.jpg",
+          "size": 294071,
+          "checksum": "sha256:fd840654e89584a9b9a06a16cdfa17ad679baaafe9fa1b993ad5d3b71b5c10ab"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/techflow-solutions-1.0.0.zip",
+          "size": 2636295,
+          "sha256": "54e9c6a6d9ad1db9964ad1376a434ffc470717c5cee3d6a1428c1c55cc9e5b97"
+        }
+      ]
+    },
+    {
+      "id": "westfield-university",
+      "name": "westfield-university",
+      "displayName": "Westfield University",
+      "description": "",
+      "category": "Casts",
+      "icon": null,
+      "kind": "cast",
+      "recommended": false,
+      "hidden": false,
+      "casts": [
+        {
+          "uuid": "5ae7aab3-e5b1-43b5-a303-5649db1864f1",
+          "name": "Westfield University"
+        }
+      ],
+      "templates": [],
+      "media": [
+        {
+          "uuid": "d94ec391-9c3e-450f-93b2-bcf1ff4901b7",
+          "filename": "University Campus.mp4",
+          "size": 1339066,
+          "checksum": "sha256:786d35c31d7a15b5bc8cc43920ffcc9ac562da81b20034c40b05238bf42dcf37"
+        },
+        {
+          "uuid": "758ec2d2-8841-4cc8-bdc6-b1a68314b08f",
+          "filename": "campus-1.jpg",
+          "size": 585048,
+          "checksum": "sha256:2a33ced54a36bd251e2ad0f34682441b511fc2c52bdfcceb52f6fd467bf9209f"
+        },
+        {
+          "uuid": "c40a851c-9c5e-449a-8cea-0b0c0768364e",
+          "filename": "campus-2.jpg",
+          "size": 377959,
+          "checksum": "sha256:734a638789705ea166093516472f7d223120efb4051411fb5b60f0376c616365"
+        },
+        {
+          "uuid": "e2aaefb8-4a34-4e95-8a7f-291f88980302",
+          "filename": "campus-4.jpg",
+          "size": 376965,
+          "checksum": "sha256:cbd118942312e348ef2b27eb1ad13fda7e2271aca2939cc57c0cd9c05dceb75e"
+        },
+        {
+          "uuid": "f63f6895-36f1-4364-aebe-f6b3aaab28d2",
+          "filename": "campus-5.jpg",
+          "size": 495212,
+          "checksum": "sha256:92a6f641d600c6f6ee47c5a8ad62d300f427ef0c9b55b5e36eb6dcd1f7103bd3"
+        },
+        {
+          "uuid": "c3820274-d029-48b5-8141-42d123325b4f",
+          "filename": "campus-6.jpg",
+          "size": 371943,
+          "checksum": "sha256:88bcae1e58561e98c57e5f04d8e033c4d94ef1bbbb151e71d20e317ad2b2a27b"
+        },
+        {
+          "uuid": "3af5ce4f-a892-4a6c-86a5-7a6f7ee4220a",
+          "filename": "campus-7.jpg",
+          "size": 358533,
+          "checksum": "sha256:d28f1041b3de9fef1d2ced68e4747e3f13b4b4c8654ae0d682f37049fe27c656"
+        }
+      ],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/westfield-university-1.0.0.zip",
+          "size": 3901479,
+          "sha256": "5229f8133eb7ce8b67fcd640cbfc8bf7204694172f4870b4774320a3da868b69"
+        }
+      ]
+    },
+    {
+      "id": "countdown-timer",
+      "name": "countdown-timer",
+      "displayName": "Countdown Timer",
+      "description": "Count down to a specific date and time",
+      "category": "time",
+      "icon": null,
+      "kind": "widget",
+      "trust": "first-party",
+      "executesCode": true,
+      "repo": "maaxton/slidecast-marketplace",
+      "author": "Waiveo",
+      "recommended": false,
+      "hidden": false,
+      "casts": [],
+      "templates": [],
+      "widgets": [
+        {
+          "uuid": "seed-widget-countdown-timer003",
+          "name": "Countdown Timer"
+        }
+      ],
+      "media": [],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/countdown-timer-1.0.0.zip",
+          "size": 2072,
+          "sha256": "850688f5cd050145b5c177ac2e39b2a54ba1bfcd27774f1da7b2054984b93d36"
+        }
+      ]
+    },
+    {
+      "id": "current-weather",
+      "name": "current-weather",
+      "displayName": "Current Weather",
+      "description": "Display current weather conditions for a location",
+      "category": "weather",
+      "icon": null,
+      "kind": "widget",
+      "trust": "first-party",
+      "executesCode": true,
+      "repo": "maaxton/slidecast-marketplace",
+      "author": "Waiveo",
+      "recommended": false,
+      "hidden": false,
+      "casts": [],
+      "templates": [],
+      "widgets": [
+        {
+          "uuid": "seed-widget-current-weather04",
+          "name": "Current Weather"
+        }
+      ],
+      "media": [],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/current-weather-1.0.0.zip",
+          "size": 7462,
+          "sha256": "04ce234de829a975805ae7ce9c81ceaed7b101049435d2fdecabbe617f19f158"
+        }
+      ]
+    },
+    {
+      "id": "date-display",
+      "name": "date-display",
+      "displayName": "Date Display",
+      "description": "Display the current date with customizable format",
+      "category": "time",
+      "icon": null,
+      "kind": "widget",
+      "trust": "first-party",
+      "executesCode": true,
+      "repo": "maaxton/slidecast-marketplace",
+      "author": "Waiveo",
+      "recommended": false,
+      "hidden": false,
+      "casts": [],
+      "templates": [],
+      "widgets": [
+        {
+          "uuid": "seed-widget-date-display-0002",
+          "name": "Date Display"
+        }
+      ],
+      "media": [],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/date-display-1.0.0.zip",
+          "size": 2079,
+          "sha256": "5849d436b806d3ee974139a9fb7edf161a81b5e7c19a0610ca71c4028a259e6e"
+        }
+      ]
+    },
+    {
+      "id": "digital-clock",
+      "name": "digital-clock",
+      "displayName": "Digital Clock",
+      "description": "Display the current time with customizable format and style",
+      "category": "time",
+      "icon": null,
+      "kind": "widget",
+      "trust": "first-party",
+      "executesCode": true,
+      "repo": "maaxton/slidecast-marketplace",
+      "author": "Waiveo",
+      "recommended": false,
+      "hidden": false,
+      "casts": [],
+      "templates": [],
+      "widgets": [
+        {
+          "uuid": "seed-widget-digital-clock-001",
+          "name": "Digital Clock"
+        }
+      ],
+      "media": [],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/digital-clock-1.0.0.zip",
+          "size": 2097,
+          "sha256": "e39b6bd9ad5b10a111f37ced1726666b069f2bc562ff62d4295b5fc460cc3bca"
+        }
+      ]
+    },
+    {
+      "id": "entity-display",
+      "name": "entity-display",
+      "displayName": "Entity Display",
+      "description": "Display state of a platform entity",
+      "category": "info",
+      "icon": null,
+      "kind": "widget",
+      "trust": "first-party",
+      "executesCode": true,
+      "repo": "maaxton/slidecast-marketplace",
+      "author": "Waiveo",
+      "recommended": false,
+      "hidden": false,
+      "casts": [],
+      "templates": [],
+      "widgets": [
+        {
+          "uuid": "seed-widget-entity-display06",
+          "name": "Entity Display"
+        }
+      ],
+      "media": [],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/entity-display-1.0.0.zip",
+          "size": 2724,
+          "sha256": "b2d2f2a57ce9bf15a53c58140c26c6eb51aead9c721a2a8829264072eb2cf503"
+        }
+      ]
+    },
+    {
+      "id": "quote-of-the-day",
+      "name": "quote-of-the-day",
+      "displayName": "Quote of the Day",
+      "description": "Display inspirational quotes - demonstrates HTML template + server code",
+      "category": "content",
+      "icon": null,
+      "kind": "widget",
+      "trust": "first-party",
+      "executesCode": true,
+      "repo": "maaxton/slidecast-marketplace",
+      "author": "Waiveo",
+      "recommended": false,
+      "hidden": false,
+      "casts": [],
+      "templates": [],
+      "widgets": [
+        {
+          "uuid": "seed-widget-quote-of-day-007",
+          "name": "Quote of the Day"
+        }
+      ],
+      "media": [],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/quote-of-the-day-1.0.0.zip",
+          "size": 3378,
+          "sha256": "2ce426cdda84ddc32fe844649893ba1bb9827b89156f0c511bf0822c9d450570"
+        }
+      ]
+    },
+    {
+      "id": "text-block",
+      "name": "text-block",
+      "displayName": "Text Block",
+      "description": "Display styled text with various formatting options",
+      "category": "content",
+      "icon": null,
+      "kind": "widget",
+      "trust": "first-party",
+      "executesCode": true,
+      "repo": "maaxton/slidecast-marketplace",
+      "author": "Waiveo",
+      "recommended": false,
+      "hidden": false,
+      "casts": [],
+      "templates": [],
+      "widgets": [
+        {
+          "uuid": "seed-widget-text-block-00005",
+          "name": "Text Block"
+        }
+      ],
+      "media": [],
+      "latest": {
+        "stable": "1.0.0",
+        "prerelease": null
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "tarball": "https://github.com/maaxton/slidecast-marketplace/releases/download/v1/text-block-1.0.0.zip",
+          "size": 1986,
+          "sha256": "134d38afe4401684f7cab3ae9f7fa02d3ece033153d41ad210af9298484ea80b"
+        }
+      ]
+    }
+  ]
+}
